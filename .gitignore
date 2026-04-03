@@ -1,0 +1,37 @@
+# Credentials — never commit
+credentials/
+settings/
+*.json.bak
+
+# Runtime artifacts
+artifacts/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.mcp.json
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+nul
+
+# Dolt database files (added by bd init)
+.dolt/
+*.db

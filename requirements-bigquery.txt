@@ -1,0 +1,2 @@
+# BigQuery connection (run: pip install -r requirements-bigquery.txt)
+google-cloud-bigquery>=3.0.0
